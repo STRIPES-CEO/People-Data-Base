@@ -20,6 +20,7 @@ fn help_screen() {
     println!("Available commands:");
     println!("/add - Add a new person");
     println!("/list - List all people");
+    println!("/search - Search for a person (not implemented yet)");
     println!("/clear - Clear the screen");
     println!("/exit - Exit the program");
 }
