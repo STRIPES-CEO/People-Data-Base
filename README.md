@@ -26,13 +26,13 @@ Make sure you have Rust and Cargo installed.
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/STRIPES-CEO/People-Data-Base.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd YOUR_PROJECT_NAME
+cd data_base_info_test
 ```
 
 Run the application:
